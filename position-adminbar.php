@@ -1,7 +1,10 @@
 <?php
 /*
-Plugin Name: Admin Bar Position
-Version: 1.1.4
+Plugin Name: Admin Bar Position — Afterware
+Requires PHP: 8.3.28
+Requires at least: 6.8.3
+Update URI: https://updates.afterware.io/admin-bar-position
+Version: 1.1.4.1
 Author: Nakashima Masahiro
 Author URI: http://www.kigurumi.asia
 Plugin URI: http://www.kigurumi.asia

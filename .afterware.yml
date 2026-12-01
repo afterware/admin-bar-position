@@ -1,0 +1,18 @@
+schema_version: 1
+slug: admin-bar-position
+name: Admin Bar Position — Afterware
+upstream:
+  source: https://wordpress.org/plugins/admin-bar-position/
+  last_version: "1.1.4"
+  branch: upstream
+main_file: position-adminbar.php
+requires:
+  php: "8.3.28"
+  wp: "6.8.3"
+build:
+  include: [SOURCE.md]
+  exclude: [tests]
+  js: none
+tests:
+  php: ["8.3.28", "8.6.0"]
+  wp: ["6.8.3", "7.1.5"]

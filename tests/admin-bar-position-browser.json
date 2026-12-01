@@ -1,0 +1,13 @@
+{
+  "asset": "js/scripts.js",
+  "markup": "<div id=\"wpadminbar\">Toolbar</div>",
+  "assertions": "const bar=document.querySelector('#wpadminbar');\njQuery('body').trigger(jQuery.Event('keydown',{shiftKey:true,keyCode:40})); if(bar.style.bottom!=='0px')throw Error('down');\njQuery('body').trigger(jQuery.Event('keydown',{shiftKey:true,keyCode:38})); if(bar.style.top!=='0px'||bar.style.bottom!=='auto')throw Error('up');",
+  "result": {
+    "slug": "admin-bar-position",
+    "passed": true,
+    "result": "passed",
+    "script_sha256": "d9749b927d2e9a0f63f0238b0df827ae92a7caa611cae5df55a1aaa8cd57263c",
+    "wordpress_jquery_sha256": "cb6f2d32c49d1c2b25e9ffc9aaafa3f83075346c01bcd4ae6eb187392a4292cf",
+    "playwright_browser_revision": 1243
+  }
+}
